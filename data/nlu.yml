@@ -1,0 +1,109 @@
+version: "2.0"
+nlu:
+  - intent: ask_symptoms
+    examples: |
+      - What are the symptoms of [diabetes](disease)?
+      - Can you tell me the symptoms of [hypertension](disease)?
+      - What are the symptoms of [asthma](disease)?
+      - I want to know the symptoms of [pneumonia](disease)?
+      - Tell me about the symptoms of [covid-19](disease)
+      - What are the symptoms of [malaria](disease)?
+
+  - intent: ask_precautions
+    examples: |
+      - What precautions should I take for [diabetes](disease)?
+      - How can I manage [hypertension](disease)?
+      - What should I do to avoid [asthma](disease) attacks?
+      - What precautions should I take for [pneumonia](disease)?
+      - How can I prevent [covid-19](disease)?
+      - What can I do to prevent [malaria](disease)?
+
+  - intent: ask_disease_info
+    examples: |
+      - Can you tell me more about [diabetes](disease)?
+      - What is [hypertension](disease)?
+      - Tell me about [asthma](disease)
+      - What is [pneumonia](disease)?
+      - Can you explain [covid-19](disease)?
+      - What is [malaria](disease)?
+
+  - intent: describe_symptoms
+    examples: |
+      - I have [headache](symptom) and [fever](symptom)
+      - I'm experiencing [shortness of breath](symptom)
+      - I've been having [chest pain](symptom) and [fatigue](symptom)
+      - My symptoms include [cough](symptom) and [sore throat](symptom)
+      - I'm feeling [dizzy](symptom) and [nauseous](symptom)
+      - I have [joint pain](symptom) and [swelling](symptom)
+      - I've noticed [blurred vision](symptom) and [increased thirst](symptom)
+      - I'm having [trouble breathing](symptom)
+      - My [blood pressure](symptom) is high
+      - I have a [rash](symptom) on my skin
+      - I've been [vomiting](symptom) since yesterday
+      - I have [frequent urination](symptom)
+      - I'm experiencing [loss of taste](symptom) and [smell](symptom)
+      - I have [muscle aches](symptom) all over
+      - I've been [sweating](symptom) a lot at night
+      - I have a [persistent cough](symptom)
+      - I've been feeling [extremely tired](symptom)
+      - I have [pain behind my eyes](symptom)
+      - I'm experiencing [memory loss](symptom)
+      - I have [difficulty sleeping](symptom)
+
+  - intent: ask_health_advice
+    examples: |
+      - What should I do if I have these symptoms?
+      - Can you give me health advice?
+      - What do you recommend for my condition?
+      - How should I treat these symptoms?
+      - What's your advice for my health issue?
+      - Should I see a doctor?
+      - Is this serious?
+      - Do I need medical attention?
+      - Can I treat this at home?
+      - What medicine should I take?
+
+  - intent: ask_for_diagnosis
+    examples: |
+      - What disease do I have?
+      - Can you diagnose me?
+      - What could be wrong with me?
+      - What's causing these symptoms?
+      - Do you know what illness I might have?
+      - Can you tell me what's wrong with me?
+      - What condition do I have?
+      - Diagnose my symptoms
+      - What's my diagnosis?
+      - Tell me what disease I have
+      - What might be causing this?
+      - Do I have a serious condition?
+      - Is this a common disease?
+      - What are these symptoms indicating?
+      - Can you identify my illness?
+
+  - intent: greet
+    examples: |
+      - Hi
+      - Hello
+      - Hey there
+      - Good morning
+      - Hi there
+      - Hello doctor
+      - Hey bot
+      - Hi, I need some medical advice
+      - Hello, can you help me with a health issue?
+      - Good day
+      - Greetings
+
+  - intent: goodbye
+    examples: |
+      - Goodbye
+      - See you later
+      - Bye
+      - Thanks, goodbye
+      - That's all I needed, bye
+      - Thank you for your help
+      - I'll talk to you later
+      - Have a good day
+      - Bye bye
+      - Thanks for the advice, goodbye

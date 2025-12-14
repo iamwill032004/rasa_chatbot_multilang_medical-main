@@ -1,0 +1,10 @@
+{
+  "0": "ask_disease_info",
+  "1": "ask_for_diagnosis",
+  "2": "ask_health_advice",
+  "3": "ask_precautions",
+  "4": "ask_symptoms",
+  "5": "describe_symptoms",
+  "6": "goodbye",
+  "7": "greet"
+}

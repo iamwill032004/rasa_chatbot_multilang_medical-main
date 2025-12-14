@@ -1,0 +1,70 @@
+{
+  "type": "IntentMaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "ask_disease_info": 0,
+        "ask_for_diagnosis": 1,
+        "ask_health_advice": 2,
+        "ask_precautions": 3,
+        "ask_symptoms": 4,
+        "back": 5,
+        "describe_symptoms": 6,
+        "goodbye": 7,
+        "greet": 8,
+        "nlu_fallback": 9,
+        "out_of_scope": 10,
+        "restart": 11,
+        "session_start": 12
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "action_provide_disease_info": 13,
+        "action_predict_disease": 14,
+        "utter_ask_for_more_symptoms": 15,
+        "utter_ask_symptoms": 16,
+        "utter_default": 17,
+        "utter_disclaimer": 18,
+        "utter_encourage_doctor_visit": 19,
+        "utter_follow_up": 20,
+        "utter_goodbye": 21,
+        "utter_greet": 22,
+        "utter_precautions_asthma": 23,
+        "utter_precautions_covid19": 24,
+        "utter_precautions_diabetes": 25,
+        "utter_precautions_hypertension": 26,
+        "utter_precautions_pneumonia": 27,
+        "utter_sorry": 28,
+        "utter_symptoms_asthma": 29,
+        "utter_symptoms_covid19": 30,
+        "utter_symptoms_diabetes": 31,
+        "utter_symptoms_hypertension": 32,
+        "utter_symptoms_pneumonia": 33
+      },
+      "entities": {
+        "disease": 0,
+        "symptom": 1
+      },
+      "slots": {
+        "predicted_disease_0": 0
+      },
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

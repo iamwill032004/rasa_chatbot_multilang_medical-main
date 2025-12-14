@@ -1,0 +1,85 @@
+version: "2.0"
+intents:
+  - ask_symptoms
+  - ask_precautions
+  - greet
+  - goodbye
+  - ask_disease_info
+  - describe_symptoms
+  - ask_health_advice
+  - ask_for_diagnosis
+
+entities:
+  - disease
+  - symptom
+
+slots:
+  predicted_disease:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: custom
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I help you today?"
+
+  utter_goodbye:
+    - text: "Goodbye! Stay healthy!"
+
+  utter_sorry:
+    - text: "I'm sorry, I didn't understand that. Could you please ask again?"
+
+  utter_symptoms_diabetes:
+    - text: "The symptoms of diabetes are increased thirst, frequent urination, hunger, fatigue, and blurred vision."
+
+  utter_precautions_diabetes:
+    - text: "For diabetes, maintain a balanced diet, exercise regularly, and monitor your blood sugar levels."
+
+  utter_symptoms_hypertension:
+    - text: "The symptoms of hypertension include headaches, dizziness, shortness of breath, and nosebleeds."
+
+  utter_precautions_hypertension:
+    - text: "For hypertension, reduce salt intake, manage stress, and exercise regularly."
+
+  utter_symptoms_asthma:
+    - text: "Asthma symptoms include shortness of breath, chest tightness, coughing, and wheezing."
+
+  utter_precautions_asthma:
+    - text: "For asthma, avoid triggers, use prescribed inhalers, and monitor air quality."
+
+  utter_symptoms_pneumonia:
+    - text: "Symptoms of pneumonia include cough with phlegm, fever, chills, and difficulty breathing."
+
+  utter_precautions_pneumonia:
+    - text: "For pneumonia, get vaccinated, maintain proper hygiene, and seek prompt medical care."
+
+  utter_symptoms_covid19:
+    - text: "Symptoms of COVID-19 include fever, cough, loss of taste/smell, fatigue, and breathing difficulties."
+
+  utter_precautions_covid19:
+    - text: "For COVID-19, wear masks, practice social distancing, get vaccinated, and maintain hand hygiene."
+
+  # Define responses for all diseases similarly (see the structure above)
+
+  utter_default:
+    - text: "I couldn't find information on that. Could you be more specific?"
+    
+  utter_ask_symptoms:
+    - text: "Could you please describe your symptoms in detail? This will help me provide a better assessment."
+    
+  utter_ask_for_more_symptoms:
+    - text: "Are you experiencing any other symptoms that you haven't mentioned yet?"
+    
+  utter_disclaimer:
+    - text: "Please note that I'm an AI assistant and not a medical professional. My assessments are based on patterns and should not replace professional medical advice."
+    
+  utter_follow_up:
+    - text: "How long have you been experiencing these symptoms?"
+    
+  utter_encourage_doctor_visit:
+    - text: "Based on what you've told me, I recommend consulting with a healthcare professional for a proper diagnosis and treatment plan."
+    
+actions:
+  - action_provide_disease_info
+  - action_predict_disease

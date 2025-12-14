@@ -1,0 +1,66 @@
+version: "2.0"
+stories:
+  - story: greet and ask symptoms
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_symptoms
+      - action: action_provide_disease_info
+
+  - story: ask precautions
+    steps:
+      - intent: ask_precautions
+      - action: action_provide_disease_info
+
+  - story: goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: ask for disease info
+    steps:
+      - intent: ask_disease_info
+      - action: action_provide_disease_info
+      
+  - story: user describes symptoms and asks for diagnosis
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: describe_symptoms
+      - action: utter_ask_for_more_symptoms
+      - intent: describe_symptoms
+      - action: action_predict_disease
+      - action: utter_disclaimer
+      - action: utter_encourage_doctor_visit
+      
+  - story: user asks for diagnosis directly
+    steps:
+      - intent: ask_for_diagnosis
+      - action: utter_ask_symptoms
+      - intent: describe_symptoms
+      - action: action_predict_disease
+      - action: utter_disclaimer
+      
+  - story: user asks for health advice after symptoms
+    steps:
+      - intent: describe_symptoms
+      - action: action_predict_disease
+      - intent: ask_health_advice
+      - action: utter_encourage_doctor_visit
+      - action: utter_disclaimer
+      
+  - story: greet and describe symptoms
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: describe_symptoms
+      - action: action_predict_disease
+      - action: utter_follow_up
+      
+  - story: user asks for health advice directly
+    steps:
+      - intent: ask_health_advice
+      - action: utter_ask_symptoms
+      - intent: describe_symptoms
+      - action: action_predict_disease
+      - action: utter_disclaimer
